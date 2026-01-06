@@ -1,0 +1,69 @@
+options:
+    gapples: 3
+    carrots: 16
+    wind_charges: 32
+    pearls: 2
+
+on first join:
+    giveKit(player)
+
+on respawn:
+    wait 1 tick
+    giveKit(player)
+
+function giveKit(p: player):
+    clear {_p}'s inventory
+
+    give {_p} {@gapples} golden apples
+    give {_p} {@carrots} golden carrots
+
+    give {_p} {@wind_charges} wind charges
+    give {_p} {@pearls} ender pearls
+
+    set {_helmet} to diamond helmet
+    enchant {_helmet} with protection 2
+    enchant {_helmet} with curse of vanishing
+    set helmet of {_p} to {_helmet}
+
+    set {_chest} to diamond chestplate
+    enchant {_chest} with protection 2
+    enchant {_chest} with curse of vanishing
+    set chestplate of {_p} to {_chest}
+
+    set {_legs} to iron leggings
+    enchant {_legs} with protection 3
+    enchant {_legs} with curse of vanishing
+    set leggings of {_p} to {_legs}
+
+    set {_boots} to diamond boots
+    enchant {_boots} with protection 2
+    enchant {_boots} with curse of vanishing
+    set boots of {_p} to {_boots}
+
+    set {_sword} to diamond sword
+    enchant {_sword} with sharpness 3
+    enchant {_sword} with curse of vanishing
+    give {_p} {_sword}
+
+    set {_axe} to diamond axe
+    enchant {_axe} with sharpness 3
+    enchant {_axe} with curse of vanishing
+    give {_p} {_axe}
+
+    set {_mace1} to mace
+    enchant {_mace1} with wind burst 1
+    enchant {_mace1} with density 2
+    enchant {_mace1} with curse of vanishing
+    give {_p} {_mace1}
+
+    set {_mace2} to mace
+    enchant {_mace2} with breach 2
+    enchant {_mace2} with curse of vanishing
+    give {_p} {_mace2}
+
+    set {_pick} to diamond pickaxe
+    enchant {_pick} with efficiency 3
+    enchant {_pick} with curse of vanishing
+    give {_p} {_pick}
+
+    set offhand item of {_p} to shield
